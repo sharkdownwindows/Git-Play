@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T08:36:20.283Z",
-  "commitSha": "9084bf84ffd7344a23cc6c2573a9ab8377deb2c9",
+  "generatedAt": "2026-12-27T08:47:29.355Z",
+  "commitSha": "9656bd62375dea32c12e06d93a5e6ea7384acbbd",
   "gitVersion": "git version 2.43.0",
   "nodeVersion": "v24.22.3",
   "diffTest": {
@@ -12,7 +12,7 @@
     "exhaustiveDepth": 3,
     "randomCases": 5000,
     "seed": 42,
-    "durationMs": 907294.515246
+    "durationMs": 1188775.754731
   },
   "coverage": {
     "commit": 5938,
@@ -27,26 +27,26 @@
       "points": [
         {
           "n": 100,
-          "medianMs": 0.21558099996764213,
-          "p95Ms": 0.4016809999011457,
+          "medianMs": 0.20633499999530613,
+          "p95Ms": 0.3866710001602769,
           "iterations": 7
         },
         {
           "n": 1000,
-          "medianMs": 1.2123279999941587,
-          "p95Ms": 1.6083400000352412,
+          "medianMs": 1.122482999926433,
+          "p95Ms": 1.733613999793306,
           "iterations": 7
         },
         {
           "n": 10000,
-          "medianMs": 17.371801999979652,
-          "p95Ms": 22.774130999925546,
+          "medianMs": 13.655529000097886,
+          "p95Ms": 19.461167000001296,
           "iterations": 7
         },
         {
           "n": 100000,
-          "medianMs": 280.08942699991167,
-          "p95Ms": 282.6891009999672,
+          "medianMs": 185.75071599986404,
+          "p95Ms": 193.8444240000099,
           "iterations": 7
         }
       ]
@@ -56,20 +56,20 @@
       "points": [
         {
           "n": 100,
-          "medianMs": 34,
-          "p95Ms": 38.40000000000873,
+          "medianMs": 31.79999999998836,
+          "p95Ms": 33.09999999999127,
           "iterations": 5
         },
         {
           "n": 1000,
-          "medianMs": 58.5,
-          "p95Ms": 100.19999999999709,
+          "medianMs": 62.10000000000582,
+          "p95Ms": 67.5,
           "iterations": 5
         },
         {
           "n": 10000,
-          "medianMs": 488.6000000000058,
-          "p95Ms": 547.4000000000087,
+          "medianMs": 475.59999999999127,
+          "p95Ms": 529.6999999999971,
           "iterations": 5
         }
       ]
